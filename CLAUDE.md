@@ -21,6 +21,8 @@ Debut releases a finished Mac `.app` outside the App Store with one command ([RE
 
 ## Status
 
-Project status lives in [README.md](README.md), in the note under the usage example.
+Project status lives in [README.md](README.md), in the note under the usage example. What comes next is the line at the end of this section.
 
 Debut's own versions are git tags (`git tag --list 'v*.*.*' --sort=-v:refname | head -1` is the latest). No file says how to cut one, so ask the user before tagging.
+
+Next: none.
